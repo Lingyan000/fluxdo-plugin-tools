@@ -407,7 +407,11 @@
           "storageScopes",
           "extendedPages",
           "timelinePages",
-          "inputOptions"
+          "inputOptions",
+          "horizontalScroll",
+          "timelineAlignment",
+          "contentEmphasis",
+          "lazyPageLayout"
         ]
       },
       "uniqueItems": true

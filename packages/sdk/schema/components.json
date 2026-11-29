@@ -305,6 +305,7 @@
   "ContentRow": {
     "parameters": [
       "detail",
+      "emphasized",
       "leading",
       "meta",
       "onTap",
@@ -315,6 +316,9 @@
     "types": {
       "detail": [
         "widget"
+      ],
+      "emphasized": [
+        "boolean"
       ],
       "leading": [
         "widget"
@@ -356,10 +360,14 @@
   },
   "CopyButton": {
     "parameters": [
+      "iconOnly",
       "label",
       "text"
     ],
     "types": {
+      "iconOnly": [
+        "boolean"
+      ],
       "label": [
         "string"
       ],
@@ -804,6 +812,24 @@
       ]
     }
   },
+  "HorizontalScroll": {
+    "parameters": [
+      "child",
+      "edgeFade",
+      "reverse"
+    ],
+    "types": {
+      "child": [
+        "widget"
+      ],
+      "edgeFade": [
+        "boolean"
+      ],
+      "reverse": [
+        "boolean"
+      ]
+    }
+  },
   "IconButton": {
     "parameters": [
       "child",
@@ -1180,6 +1206,8 @@
       "children",
       "footer",
       "hasMore",
+      "itemKeys",
+      "lazy",
       "loadMoreError",
       "loading",
       "loadingMore",
@@ -1195,6 +1223,15 @@
         "widget"
       ],
       "hasMore": [
+        "boolean"
+      ],
+      "itemKeys": [
+        "list"
+      ],
+      "itemKeys.*": [
+        "string"
+      ],
+      "lazy": [
         "boolean"
       ],
       "loadMoreError": [
@@ -1781,7 +1818,8 @@
       "loadingPlaceholder",
       "moreLabel",
       "onLoadMore",
-      "onRetry"
+      "onRetry",
+      "shortContentAlignment"
     ],
     "types": {
       "emptyTitle": [
@@ -1831,6 +1869,9 @@
       ],
       "onRetry": [
         "event"
+      ],
+      "shortContentAlignment": [
+        "string"
       ]
     }
   },
