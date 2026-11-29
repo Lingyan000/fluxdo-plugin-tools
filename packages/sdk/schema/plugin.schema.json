@@ -410,7 +410,8 @@
           "inputOptions",
           "horizontalScroll",
           "timelineAlignment",
-          "contentEmphasis"
+          "contentEmphasis",
+          "lazyPageLayout"
         ]
       },
       "uniqueItems": true
