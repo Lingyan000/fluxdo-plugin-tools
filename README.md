@@ -4,7 +4,7 @@
 
 ## 创建插件
 
-首发候选为 **1.0.0，目前仍是草稿**。以下固定 URL 在 v1.0.0 公开后才可使用；发行前用同批本地 tgz 验证。三个 npm 格式包通过同一个 GitHub Release 分发，npm registry 尚未发布。
+**1.0.0 已正式发布**。SDK、CLI 与脚手架通过[同一个 GitHub Release](https://github.com/Lingyan000/fluxdo-plugin-tools/releases/tag/v1.0.0) 分发，以下固定 URL 可直接使用。三个包采用 npm 格式，npm registry 尚未发布。
 
 ```sh
 npx --yes --package=https://github.com/Lingyan000/fluxdo-plugin-tools/releases/download/v1.0.0/create-fluxdo-plugin-1.0.0.tgz create-fluxdo-plugin my-plugin --id com.example.myplugin --template basic
